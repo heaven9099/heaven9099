@@ -1,4 +1,4 @@
-# <div align="center">💫 Crypto Trading Bot | Scrapping | Browser Automation | Captcha & ReCaptcha Bypass💫 &nbsp;</div>
+# <div align="center">💫 Blockchain | Crypto Trading Bot | Scrapping 💫 &nbsp;</div>
 
 ### ✅ Crypto Trading Bots (Arbitrage, Sniper, Copy Trading, Bundler)</br>
 ### ✅ CAPTCHA & ReCAPTCHA Bypass Systems</br>
